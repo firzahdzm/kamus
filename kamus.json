@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "kata": "Heap",
+      "definisi": "struktur pohon untuk antrian prioritas"
+    },
+    {
+      "kata": "Array",
+      "definisi": "kumpulan elemen berurutan dengan indeks"
+    },
+    {
+      "kata": "BST",
+      "definisi": "binary tree dengan aturan kiri < akar < kanan"
+    },
+    {
+      "kata": "Graph",
+      "definisi": "kumpulan simpul yang terhubung oleh sisi"
+    },
+    {
+      "kata": "Queue",
+      "definisi": "struktur FIFO (masuk pertama keluar pertama)"
+    },
+    {
+      "kata": "Stack",
+      "definisi": "struktur LIFO (masuk terakhir keluar pertama)"
+    }
+  ]
+}
